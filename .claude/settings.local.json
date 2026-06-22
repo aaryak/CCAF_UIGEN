@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "PowerShell(cd \"D:\\\\Learning\\\\Claude_Certification\\\\uigen\"; $env:NODE_OPTIONS='--require ./node-compat.cjs'; npx next dev --turbopack)",
+      "PowerShell(Set-Location \"D:\\\\Learning\\\\Claude_Certification\\\\uigen\"; $env:NODE_OPTIONS=\"--require ./node-compat.cjs\"; npx next dev --turbopack)",
+      "Bash(Get-Content \"C:\\\\Users\\\\aaryak\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\D--Learning-Claude-Certification-uigen\\\\78d43039-ce82-4457-a93a-ca229ca1d2d7\\\\tasks\\\\b3vzgwgl4.output\" -Wait)",
+      "Bash(Select-String --line-buffered \"Ready|Error|error|failed|EADDRINUSE\")",
+      "Bash(winget install *)",
+      "Bash(dir D:LearningClaude_CertificationClaude_Code_in_Actionuigen_changed *)"
+    ]
+  }
+}
