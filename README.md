@@ -2,6 +2,8 @@
 
 AI-powered React component generator with live preview.
 
+> **Note:** This branch and commit were created to test the `/review` command of Claude Code — a built-in skill that performs automated code review on GitHub pull requests.
+
 ## Prerequisites
 
 - Node.js 18+
